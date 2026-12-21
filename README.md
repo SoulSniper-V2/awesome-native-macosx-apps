@@ -771,6 +771,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"></td>
+<td><strong><a href="https://chatexhibit.me/">Exhibit</a></strong><br><sub>Export iMessage, WhatsApp, Signal, and SMS chats to court-ready PDF on Mac. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/pdfgear.png" width="48" height="48" alt="PDFgear icon"></td>
 <td><strong><a href="https://www.pdfgear.com/">PDFgear</a></strong><br><sub>Free PDF editor for macOS. <code>Free</code></sub></td>
 </tr>
